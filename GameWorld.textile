@@ -1,4 +1,4 @@
-GAMES I (100%) COMPLETED:
+*GAMES I 100% COMPLETED:*
 Super Mario Bros. (NES – Android – John NESS)
 Super Mario Land 2 (GB – Android – My OldBoy!)
 Donkey Kong Country (NES – Android – John NESS)
@@ -20,16 +20,24 @@ Yoshi’s Woolly World (WiiU)
 Paper Mario: Color Splash (WiiU)
 Captain Toad: Treasure Tracker (WiiU)
 Super Mario Bros. Peach’s Adventure (SNES – WiiU – RetroArch)
-Super Smash Bros. 4 (WiiU)
 Kirby’s Dream Land (GB – WiiU – VC (Kirby’s Dream Collection))
 Kirby’s Dream Land 2 (GB – WiiU – VC (Kirby’s Dream Collection))
 
+- CONSOLE LIKE NOT NINTENDO GAMES:
+Super Cat Tales (Android)
+
 GAMES I’M CURRENTLY PLAYING:
-The Legends of Zelda: The Wind Waker HD (WiiU)
-Luigi’s Mansion (GC – WiiU – VC)
+Axiom Verge (WiiU)
+
+- GAMES THAT YOU CAN'T COMPLETE:
+Super Smash Bros. 4 (WiiU)
+Minecraft (WiiU)
+
+- CONSOLE LIKE NOT NINTENDO GAMES:
+Super Cat Tales 2 (Android)
 
 GAMES I’M MAYBE GONNA PLAY:
-All Kirby games up to and including Kirby and the Rainbow Curse (without Mass Attack, Canvas Curse and Triple Deluxe).
+Kirby and the Rainbow Curse (WiiU)
 Pikmin (GC – WiiU – VC)
 Pikmin 2 (GC – WiiU – VC)
 Paper Mario: The Thousand Year Door (GC – WiiU – VC)
@@ -49,6 +57,9 @@ The Legend of Zelda: Link’s Awakening (Switch)
 The Legend of Zelda: Skyward Sword HD (Switch)
 Hyrule Warriors: Definitive Edition (Switch)
 Hyrule Warriors: Age of Calamity (Switch)
+Xenoblade Chronicles: Definitive Edition (Switch)
+Xenoblade Chronicles 2 (Switch)
+Minecraft (Switch)
 Minecraft Dungeons (Switch)
 Hollow Knight (Switch)
 Super Kirby Clash (Switch)
@@ -62,7 +73,7 @@ Deltarune (Switch)
 The Touryst (Switch)
 Octopath Traveler (Switch)
 
-- UPCOMING:
+- UPCOMING GAMES:
 Miitopia (Switch)
 Hollow Knight: Silksong (Switch)
 The Binding of Isaac: Repentance (Switch)
