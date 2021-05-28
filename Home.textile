@@ -3,3 +3,4 @@ Welcome to my main GitHub wiki!
 *Pages:*
 Home: Main page (this page).
 GameWorld: Check out which games I completed, I'm playing, I'm going to play and I want to play!
+MainSSB: See which SSB character is my main!
